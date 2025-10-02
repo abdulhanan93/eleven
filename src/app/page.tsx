@@ -1,4 +1,5 @@
-import Navbar from '@/components/Navbar'
+
+import Navbar from '@/components/navbar'
 import Image from 'next/image'
 import Link from 'next/link'
 
@@ -9,7 +10,7 @@ export default function Home() {
       <main className="p-8 text-center">
         <h1 className="text-4xl font-bold mb-4">Job Opening: Office Supervisor</h1>
         <Image
-          src="/office.jpg"
+          src="/patch.jfif"
           alt="Office"
           width={500}
           height={300}
